@@ -1,41 +1,34 @@
 {
   "project_info": {
-    "project_number": "420707130894",
-    "project_id": "prak-pm-350c7",
-    "storage_bucket": "prak-pm-350c7.firebasestorage.app"
+    "project_number": "290154624890",
+    "project_id": "tes2prakpm",
+    "storage_bucket": "tes2prakpm.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:420707130894:android:440ecf09f9c8e4bfb3665f",
+        "mobilesdk_app_id": "1:290154624890:android:28bc7ff031f5684161c8c3",
         "android_client_info": {
           "package_name": "com.example.my_app.my_app"
         }
       },
       "oauth_client": [
         {
-          "client_id": "420707130894-ormdv62s69k79fj185b9afupvaj9i8k5.apps.googleusercontent.com",
+          "client_id": "290154624890-bjhk812485uug2gt0kr3a18dfpg262ap.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyCxj_8UL74SjVC0WGSBi3g3WunPBEoQxLQ"
+          "current_key": "AIzaSyA6e24FYm40I4I3xMW4xn04WhGBDb6zTJc"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "420707130894-ormdv62s69k79fj185b9afupvaj9i8k5.apps.googleusercontent.com",
+              "client_id": "290154624890-bjhk812485uug2gt0kr3a18dfpg262ap.apps.googleusercontent.com",
               "client_type": 3
-            },
-            {
-              "client_id": "420707130894-g74rnja3cfkk5i90gq8gmf528arna04r.apps.googleusercontent.com",
-              "client_type": 2,
-              "ios_info": {
-                "bundle_id": "com.example.prakPm"
-              }
             }
           ]
         }
@@ -43,43 +36,28 @@
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:420707130894:android:917c6f3ea2559748b3665f",
+        "mobilesdk_app_id": "1:290154624890:android:0d162417cf43768f61c8c3",
         "android_client_info": {
-          "package_name": "com.example.prak_pm"
+          "package_name": "com.example.my_first_flutter_app"
         }
       },
       "oauth_client": [
         {
-          "client_id": "420707130894-e4eurat8ftug40lgcb2dmbj396t3132q.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.example.prak_pm",
-            "certificate_hash": "2d5dc0823d3c1c543e043dd0a1a1fcb6fb7ac635"
-          }
-        },
-        {
-          "client_id": "420707130894-ormdv62s69k79fj185b9afupvaj9i8k5.apps.googleusercontent.com",
+          "client_id": "290154624890-bjhk812485uug2gt0kr3a18dfpg262ap.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyCxj_8UL74SjVC0WGSBi3g3WunPBEoQxLQ"
+          "current_key": "AIzaSyA6e24FYm40I4I3xMW4xn04WhGBDb6zTJc"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "420707130894-ormdv62s69k79fj185b9afupvaj9i8k5.apps.googleusercontent.com",
+              "client_id": "290154624890-bjhk812485uug2gt0kr3a18dfpg262ap.apps.googleusercontent.com",
               "client_type": 3
-            },
-            {
-              "client_id": "420707130894-g74rnja3cfkk5i90gq8gmf528arna04r.apps.googleusercontent.com",
-              "client_type": 2,
-              "ios_info": {
-                "bundle_id": "com.example.prakPm"
-              }
             }
           ]
         }

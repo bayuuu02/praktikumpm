@@ -60,14 +60,14 @@ class ProfileScreen extends StatelessWidget{
                           child: Image.asset('lib/assets/images/pp.png'),
                         ),
                         Text(
-                          'Rayza Indafri Yahya',
+                          'Nur Bayu',
                           style: TextStyle(
                               fontSize: 16,
                               fontWeight: FontWeight.w600
                           ),
                         ),
                         Text(
-                          'rayzaganteng@students.usu.ac.id',
+                          'bayukeren@students.usu.ac.id',
                           style: TextStyle(
                               fontSize: 14,
                               fontWeight: FontWeight.w500,

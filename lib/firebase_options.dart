@@ -41,52 +41,51 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDD0OLUB_PQO1eCEbm_F-XWLBPu76EByvY',
-    appId: '1:420707130894:web:ca4a2191fa41c1c8b3665f',
-    messagingSenderId: '420707130894',
-    projectId: 'prak-pm-350c7',
-    authDomain: 'prak-pm-350c7.firebaseapp.com',
-    storageBucket: 'prak-pm-350c7.firebasestorage.app',
-    measurementId: 'G-54MJQ2Q22V',
+    apiKey: 'AIzaSyBZemMFbRfmW_tSTTGBXeIsOueVsXuNetM',
+    appId: '1:290154624890:web:b0bcb5392b1d00f861c8c3',
+    messagingSenderId: '290154624890',
+    projectId: 'tes2prakpm',
+    authDomain: 'tes2prakpm.firebaseapp.com',
+    storageBucket: 'tes2prakpm.firebasestorage.app',
+    measurementId: 'G-PVEN6GBDL4',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCxj_8UL74SjVC0WGSBi3g3WunPBEoQxLQ',
-    appId: '1:420707130894:android:440ecf09f9c8e4bfb3665f',
-    messagingSenderId: '420707130894',
-    projectId: 'prak-pm-350c7',
-    storageBucket: 'prak-pm-350c7.firebasestorage.app',
+    apiKey: 'AIzaSyA6e24FYm40I4I3xMW4xn04WhGBDb6zTJc',
+    appId: '1:290154624890:android:28bc7ff031f5684161c8c3',
+    messagingSenderId: '290154624890',
+    projectId: 'tes2prakpm',
+    storageBucket: 'tes2prakpm.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyAF4K9Oo8uZ9aLEy7yGd7SWawbtLbPs85c',
-    appId: '1:420707130894:ios:6fcc4fb76cf50a9fb3665f',
-    messagingSenderId: '420707130894',
-    projectId: 'prak-pm-350c7',
-    storageBucket: 'prak-pm-350c7.firebasestorage.app',
-    androidClientId: '420707130894-e4eurat8ftug40lgcb2dmbj396t3132q.apps.googleusercontent.com',
-    iosClientId: '420707130894-gpk08b9as3euqqrk8l65abbi7325ce4p.apps.googleusercontent.com',
+    apiKey: 'AIzaSyAeeWbaxTCsxpxxgjQmtQ1gem9X1y246Mg',
+    appId: '1:290154624890:ios:388e9303c8025a0561c8c3',
+    messagingSenderId: '290154624890',
+    projectId: 'tes2prakpm',
+    storageBucket: 'tes2prakpm.firebasestorage.app',
+    iosClientId: '290154624890-ndtd5vov9o36ibofcm9cmaql8sa0h7k4.apps.googleusercontent.com',
     iosBundleId: 'com.example.myapp.myApp',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyAF4K9Oo8uZ9aLEy7yGd7SWawbtLbPs85c',
-    appId: '1:420707130894:ios:6fcc4fb76cf50a9fb3665f',
-    messagingSenderId: '420707130894',
-    projectId: 'prak-pm-350c7',
-    storageBucket: 'prak-pm-350c7.firebasestorage.app',
-    androidClientId: '420707130894-e4eurat8ftug40lgcb2dmbj396t3132q.apps.googleusercontent.com',
-    iosClientId: '420707130894-gpk08b9as3euqqrk8l65abbi7325ce4p.apps.googleusercontent.com',
+    apiKey: 'AIzaSyAeeWbaxTCsxpxxgjQmtQ1gem9X1y246Mg',
+    appId: '1:290154624890:ios:388e9303c8025a0561c8c3',
+    messagingSenderId: '290154624890',
+    projectId: 'tes2prakpm',
+    storageBucket: 'tes2prakpm.firebasestorage.app',
+    iosClientId: '290154624890-ndtd5vov9o36ibofcm9cmaql8sa0h7k4.apps.googleusercontent.com',
     iosBundleId: 'com.example.myapp.myApp',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyDD0OLUB_PQO1eCEbm_F-XWLBPu76EByvY',
-    appId: '1:420707130894:web:00e7caebe7cf1e46b3665f',
-    messagingSenderId: '420707130894',
-    projectId: 'prak-pm-350c7',
-    authDomain: 'prak-pm-350c7.firebaseapp.com',
-    storageBucket: 'prak-pm-350c7.firebasestorage.app',
-    measurementId: 'G-EEH0J4Y29Y',
+    apiKey: 'AIzaSyBZemMFbRfmW_tSTTGBXeIsOueVsXuNetM',
+    appId: '1:290154624890:web:9a2d896d87d6b14461c8c3',
+    messagingSenderId: '290154624890',
+    projectId: 'tes2prakpm',
+    authDomain: 'tes2prakpm.firebaseapp.com',
+    storageBucket: 'tes2prakpm.firebasestorage.app',
+    measurementId: 'G-FLNPQ54VJE',
   );
+
 }
